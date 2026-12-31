@@ -10,7 +10,7 @@
     "start": "node .output/server/index.mjs"
   },
   "dependencies": {
-    "nuxt": "4.6.3"
+    "nuxt": "4.6.4"
   },
   "overrides": {
     "nitropack": "2.13.5"
